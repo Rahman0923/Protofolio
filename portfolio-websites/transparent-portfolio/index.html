@@ -14,22 +14,40 @@
 </head>
 
 <body>
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+<script>
+  const toggle = document.getElementById("menu-toggle");
+  const navLinks = document.getElementById("nav-links");
+
+  toggle.addEventListener("click", () => {
+    navLinks.classList.toggle("show");
+    toggle.classList.toggle("active");
+  });
+</script>
+
 
   <video autoplay loop muted playsinline class="back-vid">
     <source src="images/galaxy.mp4" type="video/mp4" />
   </video>
 
 
-  <nav>
-    <h1><span style="color: #4acfee;">Abdurrahman</span> Arief</h1>
-    <ul>
-      <li><a href="#home" class="active">Home</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
+ <nav>
+  <h1><span style="color: #4acfee;">Abdurrahman</span> Arief</h1>
+
+  <!-- Tombol Hamburger -->
+  <div class="menu-toggle" id="menu-toggle">
+    <i class="fas fa-bars"></i>
+  </div>
+
+  <!-- Navigasi -->
+  <ul id="nav-links">
+    <li><a href="#home" class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
 
  
   <section class="hero" id="home">
@@ -46,7 +64,7 @@
        target="_blank" 
        rel="noopener noreferrer" 
        class="btn">
-       DOWNLOAD CV
+       Lihat CV
     </a>
 </div>
         </div>
@@ -67,27 +85,58 @@
     </p>
   </section>
 
+<section class="documentation" id="documentation">
+  <h1 data-aos="fade-up">Documentation</h1>
+  <div class="doc-container">
+    
+    <div class="doc-card" data-aos="flip-left">
+      <img src="images/fotoproduct.png" alt="Project 1">
+      <div class="doc-overlay">
+        <p>Product App</p>
+      </div>
+    </div>
 
-<section class="projects" id="projects">
-  <h1 data-aos="fade-up">Projects</h1>
-  <div class="project-container">
-    <div class="project-card" data-aos="zoom-in">
-      <h2>Product</h2>
-      <p>USE THE PHP, SQL, CRUD </p>
-      <a href="http://localhost/PRODUCT/login.php" target="_blank" rel="noopener noreferrer">🔗 Lihat Project</a>
+    <div class="doc-card" data-aos="flip-left" data-aos-delay="150">
+      <img src="images/productlaravel.png" alt="Project 2">
+      <div class="doc-overlay">
+        <p>Laravel Panel</p>
+      </div>
     </div>
-    <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
-      <h2>Laravel</h2>
-      <p>Laravel + MySQL project with product management and admin panel.</p>
-      <a href="http://127.0.0.1:8000/"noopener noreferrer">🔗 Lihat Project</a>
+
+    <div class="doc-card" data-aos="flip-left" data-aos-delay="300">
+      <img src="images/fotoalam.jpg" alt="Project 3">
+      <div class="doc-overlay">
+        <p>Multimedia Work</p>
+      </div>
     </div>
-    <div class="project-card" data-aos="zoom-in" data-aos-delay="400">
-      <h2>PROJECT MULTIMEDIA
-      <p>many project </p>
+
+    <div class="doc-card" data-aos="flip-left" data-aos-delay="450">
+      <img src="images/project.png" alt="Project 4">
+      <div class="doc-overlay">
+        <p>UI Design</p>
+      </div>
     </div>
+
   </div>
 </section>
 
+
+  <!-- Script AOS (kalau belum ada) -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+
+</body>
+</html>
+
+      </div>
+    </div>
+  </div>
+</section>
   <section class="skills" id="skills">
     <h1 data-aos="fade-up">Skills</h1>
     <div class="skills-container">
